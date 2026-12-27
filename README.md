@@ -61,8 +61,8 @@ Vercel → projeto → **Settings → Environment Variables** (marcar Production
 
 ```
 SUPABASE_URL              = https://ddgtoebsmmyneumolycy.supabase.co
-SUPABASE_SERVICE_ROLE_KEY = sb_secret_3Mu9B0sLgtG-vh0uHPTZTw_UUmLv4ms
-BREVO_API_KEY             = xsmtpsib-38f256584d67612325ce0b376f88a1cbe907978db0cc973611c7557017fdc22c-smR2Vf71geocY2uq
+SUPABASE_SERVICE_ROLE_KEY = <só na Vercel, nunca aqui>
+BREVO_API_KEY             = <só na Vercel, nunca aqui>
 BREVO_LIST_ID             = 2
 ```
 
